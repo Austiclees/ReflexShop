@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:00:56Z",
+  "generated_at": "2026-12-12T08:00:15Z",
   "shop_items": [
     {
       "id": 1,
@@ -48,34 +48,34 @@
   ],
   "community": {
     "total_verified": 186,
-    "total_comments": 1833,
-    "total_clams": 22985,
-    "total_xp": 30857
+    "total_comments": 1840,
+    "total_clams": 23055,
+    "total_xp": 30968
   },
   "top_clam_holders": [
     {
       "name": "epickade",
-      "clams": 1970,
+      "clams": 1980,
       "avatar_url": "https://cdn.discordapp.com/avatars/1152394937187446936/e9791058c0255c0d2e6ec6f5702f8b8b.png?size=64"
     },
     {
       "name": "Sir Sunkruhm",
-      "clams": 1965,
+      "clams": 1975,
       "avatar_url": "https://cdn.discordapp.com/avatars/251951132396486657/e23fe7b1af27ec8481cdb3ba24b59473.png?size=64"
     },
     {
       "name": "Shadow_Spark96",
-      "clams": 1835,
+      "clams": 1845,
       "avatar_url": "https://cdn.discordapp.com/avatars/941568934321201192/9af6aa9eadf08b409414b8c614e74b46.png?size=64"
     },
     {
       "name": "GOD OF CAKE",
-      "clams": 1470,
+      "clams": 1480,
       "avatar_url": "https://cdn.discordapp.com/avatars/386284739197403158/b1af7d6c10cd85991b093ab168eefb1c.png?size=64"
     },
     {
       "name": "Monstar",
-      "clams": 1280,
+      "clams": 1290,
       "avatar_url": "https://cdn.discordapp.com/avatars/949554300462432286/b9983766664460a3a7ae926985db7460.png?size=64"
     }
   ],
