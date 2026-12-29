@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:01:01Z",
+  "generated_at": "2026-12-29T08:00:21Z",
   "shop_items": [
     {
       "id": 1,
@@ -48,9 +48,9 @@
   ],
   "community": {
     "total_verified": 187,
-    "total_comments": 1909,
-    "total_clams": 23765,
-    "total_xp": 31918
+    "total_comments": 1911,
+    "total_clams": 23785,
+    "total_xp": 31938
   },
   "top_clam_holders": [
     {
